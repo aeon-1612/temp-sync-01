@@ -51,8 +51,6 @@ jobs:
 
       - name: Build debug APK
         working-directory: private-source
-        env:
-          GITHUB_RUN_NUMBER: ${{ github.run_number }}
         run: |
           set -euo pipefail
           chmod +x gradlew
