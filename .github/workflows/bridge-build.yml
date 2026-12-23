@@ -265,3 +265,5 @@ jobs:
 # Rebuild latest app ranking, launcher fallback and process-scoped multi-step sequence fixes.
 
 # Re-run after updating resolver regression expectation to deterministic ranking.
+
+# Rebuild after accurate MIUI app-launch notification fallback reporting.
