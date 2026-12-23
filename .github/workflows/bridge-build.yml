@@ -68,10 +68,10 @@ jobs:
           cd private-source
           if [ -f ./gradlew ]; then
             chmod +x ./gradlew
-            ./gradlew assembleDebug -x test -x lint --no-daemon --build-cache
+            ./gradlew clean testDebugUnitTest assembleDebug --no-daemon --build-cache
           else
             echo "::warning::gradlew is absent from the private source checkout; using installed Gradle 8.7."
-            gradle assembleDebug -x test -x lint --no-daemon --build-cache
+            gradle clean testDebugUnitTest assembleDebug --no-daemon --build-cache
           fi
 
       - name: Verify APK package and signing certificate
