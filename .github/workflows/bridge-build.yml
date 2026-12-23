@@ -241,3 +241,5 @@ jobs:
 # Rebuild: explicit stop phrases also work after Reaper wake-word prefix.
 
 # Rebuild from private feat/aegis-core-v2 after the repository-level Sherpa exclusion fix.
+
+# Rebuild after correcting the upstream Sherpa-ONNX Android JitPack coordinate in private source.
