@@ -277,3 +277,5 @@ jobs:
 # Final build includes Lite HUD trim-memory fallback and latest swipe phrase fixes.
 
 # Rebuild final Hindi chandrabindu direction aliases and regression tests.
+
+# Rebuild after Devanagari imperative and direction-side normalization test corrections.
