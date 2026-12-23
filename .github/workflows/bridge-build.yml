@@ -251,3 +251,4 @@ jobs:
 # Rebuild Google SpeechRecognizer rollback with scoped STREAM_SYSTEM chime suppression.
 # Build latest feat/aegis-core-v2 command catalog and mic-toggle implementation.
 # Rebuild after correcting Android API return types and settings action compatibility.
+# Include final microphone-permission idle-state UI fix.
