@@ -253,3 +253,5 @@ jobs:
 # Rebuild after correcting Android API return types and settings action compatibility.
 # Include final microphone-permission idle-state UI fix.
 # Include automatic brightness command alias in final local command catalog.
+
+# Build offline multi-step planner, cancellable per-step timers, swipe and chat/type accessibility updates.
