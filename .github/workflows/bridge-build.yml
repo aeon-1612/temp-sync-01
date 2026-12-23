@@ -247,3 +247,5 @@ jobs:
 # Rebuild after Sherpa transcriber Context logging and Zipformer2 config corrections.
 
 # Build latest Sherpa atomic model download and one-shot fallback fixes.
+
+# Rebuild latest AGIS Sherpa fallback, fast local package routing, and signing newline fixes.
