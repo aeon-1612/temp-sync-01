@@ -196,3 +196,5 @@ jobs:
 # Rebuild latest feat/aegis-core-v2 head after final voice and inventory commits.
 
 # Rebuild updater APK archive certificate extraction fix.
+
+# Ensure bridge checks out updater archive-certificate parsing commit.
