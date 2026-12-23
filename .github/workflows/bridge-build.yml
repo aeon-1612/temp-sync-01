@@ -275,3 +275,5 @@ jobs:
 # Rebuild latest directional Accessibility gestures, command aliases, and tactical HUD redesign.
 
 # Final build includes Lite HUD trim-memory fallback and latest swipe phrase fixes.
+
+# Rebuild final Hindi chandrabindu direction aliases and regression tests.
