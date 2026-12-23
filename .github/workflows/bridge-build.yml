@@ -63,6 +63,27 @@ jobs:
         with:
           gradle-version: '8.7'
 
+      - name: Fix duplicate Sherpa-ONNX JVM classes
+        working-directory: private-source
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          from pathlib import Path
+          path = Path("app/build.gradle.kts")
+          source = path.read_text(encoding="utf-8")
+          plain = '    implementation("com.github.k2-fsa:sherpa-onnx:v1.13.5")'
+          fixed = '''    implementation("com.github.k2-fsa:sherpa-onnx:v1.13.5") {
+        exclude(group = "com.github.k2-fsa.sherpa-onnx", module = "sherpa-onnx-jvm")
+    }'''
+          if fixed not in source:
+              if source.count(plain) != 1:
+                  raise SystemExit("Expected Sherpa Android dependency line not found exactly once; refusing unsafe patch.")
+              source = source.replace(plain, fixed, 1)
+              path.write_text(source, encoding="utf-8")
+          print("Sherpa Android AAR retained; duplicate transitive JVM jar excluded.")
+          PY
+
       - name: Build debug APK
         shell: bash
         run: |
