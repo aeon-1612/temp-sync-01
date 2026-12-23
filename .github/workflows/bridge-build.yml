@@ -243,3 +243,5 @@ jobs:
 # Rebuild from private feat/aegis-core-v2 after the repository-level Sherpa exclusion fix.
 
 # Rebuild after correcting the upstream Sherpa-ONNX Android JitPack coordinate in private source.
+
+# Rebuild after Sherpa transcriber Context logging and Zipformer2 config corrections.
