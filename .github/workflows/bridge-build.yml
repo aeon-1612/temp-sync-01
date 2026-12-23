@@ -190,3 +190,5 @@ jobs:
 # Final rerun includes latest TTS error callback guard.
 
 # Rebuild against the latest signing diagnostics and updater fingerprint logging changes.
+
+# Rebuild: bounded app inventory warmup and SpeechRecognizer silence retry fix.
