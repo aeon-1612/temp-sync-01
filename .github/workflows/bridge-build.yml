@@ -245,3 +245,5 @@ jobs:
 # Rebuild after correcting the upstream Sherpa-ONNX Android JitPack coordinate in private source.
 
 # Rebuild after Sherpa transcriber Context logging and Zipformer2 config corrections.
+
+# Build latest Sherpa atomic model download and one-shot fallback fixes.
