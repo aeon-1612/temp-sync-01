@@ -267,3 +267,5 @@ jobs:
 # Re-run after updating resolver regression expectation to deterministic ranking.
 
 # Rebuild after accurate MIUI app-launch notification fallback reporting.
+
+# Rebuild: smart Hinglish delayed-action parsing and recursion-safe sequence step routing.
