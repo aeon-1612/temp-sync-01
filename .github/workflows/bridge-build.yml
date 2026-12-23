@@ -273,3 +273,5 @@ jobs:
 # Rebuild: normalize back-karna and piche-jao actions after parsed timer delay.
 
 # Rebuild latest directional Accessibility gestures, command aliases, and tactical HUD redesign.
+
+# Final build includes Lite HUD trim-memory fallback and latest swipe phrase fixes.
