@@ -255,3 +255,5 @@ jobs:
 # Include automatic brightness command alias in final local command catalog.
 
 # Build offline multi-step planner, cancellable per-step timers, swipe and chat/type accessibility updates.
+
+# Final source includes real multiline sequence diagnostics and corrected parser escapes.
