@@ -259,3 +259,5 @@ jobs:
 # Final source includes real multiline sequence diagnostics and corrected parser escapes.
 
 # Rebuild redesigned AGIS dark flagship interface from feat/aegis-core-v2.
+
+# Rebuild after composer button view-type correction.
