@@ -261,3 +261,5 @@ jobs:
 # Rebuild redesigned AGIS dark flagship interface from feat/aegis-core-v2.
 
 # Rebuild after composer button view-type correction.
+
+# Rebuild latest app ranking, launcher fallback and process-scoped multi-step sequence fixes.
