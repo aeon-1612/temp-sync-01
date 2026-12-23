@@ -225,3 +225,5 @@ jobs:
 # Rebuild: 30-minute persistent Live session, no silence auto-exit, wake lock and local routing latency fix.
 
 # Rebuild: explicit stop phrases also work after Reaper wake-word prefix.
+
+# Rebuild from private feat/aegis-core-v2 after the repository-level Sherpa exclusion fix.
