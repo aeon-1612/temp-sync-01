@@ -192,3 +192,5 @@ jobs:
 # Rebuild against the latest signing diagnostics and updater fingerprint logging changes.
 
 # Rebuild: bounded app inventory warmup and SpeechRecognizer silence retry fix.
+
+# Rebuild latest feat/aegis-core-v2 head after final voice and inventory commits.
