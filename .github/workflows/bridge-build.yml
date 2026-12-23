@@ -263,3 +263,5 @@ jobs:
 # Rebuild after composer button view-type correction.
 
 # Rebuild latest app ranking, launcher fallback and process-scoped multi-step sequence fixes.
+
+# Re-run after updating resolver regression expectation to deterministic ranking.
