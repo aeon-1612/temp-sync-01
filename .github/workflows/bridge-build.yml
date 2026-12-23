@@ -63,39 +63,53 @@ jobs:
         with:
           gradle-version: '8.7'
 
-      - name: Fix duplicate Sherpa-ONNX JVM classes
-        working-directory: private-source
-        shell: bash
-        run: |
-          set -euo pipefail
-          python3 - <<'PY'
-          from pathlib import Path
-          path = Path("app/build.gradle.kts")
-          source = path.read_text(encoding="utf-8")
-          plain = '    implementation("com.github.k2-fsa:sherpa-onnx:v1.13.5")'
-          fixed = '''    implementation("com.github.k2-fsa:sherpa-onnx:v1.13.5") {
-        exclude(group = "com.github.k2-fsa.sherpa-onnx", module = "sherpa-onnx-jvm")
-    }'''
-          if fixed not in source:
-              if source.count(plain) != 1:
-                  raise SystemExit("Expected Sherpa Android dependency line not found exactly once; refusing unsafe patch.")
-              source = source.replace(plain, fixed, 1)
-              path.write_text(source, encoding="utf-8")
-          print("Sherpa Android AAR retained; duplicate transitive JVM jar excluded.")
-          PY
-
       - name: Build debug APK
+        id: gradle-build
         shell: bash
         run: |
           set -euo pipefail
           cd private-source
           if [ -f ./gradlew ]; then
             chmod +x ./gradlew
-            ./gradlew clean testDebugUnitTest assembleDebug --no-daemon --build-cache
+            ./gradlew clean testDebugUnitTest assembleDebug --no-daemon --build-cache 2>&1 | tee "$GITHUB_WORKSPACE/build.log"
           else
             echo "::warning::gradlew is absent from the private source checkout; using installed Gradle 8.7."
-            gradle clean testDebugUnitTest assembleDebug --no-daemon --build-cache
+            gradle clean testDebugUnitTest assembleDebug --no-daemon --build-cache 2>&1 | tee "$GITHUB_WORKSPACE/build.log"
           fi
+
+      - name: Print sanitized Gradle failure summary
+        if: failure() && steps.gradle-build.outcome == 'failure'
+        shell: bash
+        run: |
+          set -euo pipefail
+          LOG="$GITHUB_WORKSPACE/build.log"
+          if [ ! -s "$LOG" ]; then
+            echo "Gradle failed before producing a build log."
+            exit 0
+          fi
+          if grep -q '\* What went wrong:' "$LOG"; then
+            awk '/\* What went wrong:/{show=1; count=0} show && count < 15 {print; count++}' "$LOG"
+          else
+            grep -E '^(FAILURE:|e: |Execution failed|Could not |Duplicate class|> Task .* FAILED)' "$LOG" | head -n 15 || true
+          fi | sed -E "s#${GITHUB_WORKSPACE}/private-source#<private-source>#g; s#${RUNNER_TEMP}#<runner-temp>#g"
+
+      - name: Upload failed Gradle log to private latest-build release
+        if: failure() && steps.gradle-build.outcome == 'failure'
+        continue-on-error: true
+        working-directory: private-source
+        env:
+          GH_TOKEN: ${{ secrets.BRIDGE_PAT }}
+          PRIVATE_REPO: ${{ secrets.PRIVATE_REPO }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -s "$GITHUB_WORKSPACE/build.log"
+          cp "$GITHUB_WORKSPACE/build.log" "$GITHUB_WORKSPACE/last-build.log"
+          SOURCE_SHA="$(git rev-parse HEAD)"
+          if ! gh release view latest-build --repo "$PRIVATE_REPO" >/dev/null 2>&1; then
+            gh release create latest-build --repo "$PRIVATE_REPO" --target "$SOURCE_SHA" --title "AEGiS latest build" --notes "Automatically published private Android build."
+          fi
+          gh release upload latest-build "$GITHUB_WORKSPACE/last-build.log" --repo "$PRIVATE_REPO" --clobber
 
       - name: Verify APK package and signing certificate
         working-directory: private-source
