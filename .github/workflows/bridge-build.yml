@@ -22,8 +22,8 @@ jobs:
       - name: Checkout private source
         uses: actions/checkout@v4
         with:
-          repository: ${{ secrets.PRIVATE_REPO }}
-          ref: feat/aegis-core-v2
+          repository: aeon-1612/Aegis-Assistant
+          ref: dfe34e9a7f2bee8fe1c29e3d4310eb2ea5fbcc60
           token: ${{ secrets.BRIDGE_PAT }}
           path: private-source
           persist-credentials: false
@@ -53,6 +53,13 @@ jobs:
           ls -la
           echo "Private source checkout:"
           ls -la private-source
+          ACTUAL_SOURCE_SHA="$(git -C private-source rev-parse HEAD)"
+          EXPECTED_SOURCE_SHA="dfe34e9a7f2bee8fe1c29e3d4310eb2ea5fbcc60"
+          echo "Checked out Aegis source SHA=$ACTUAL_SOURCE_SHA"
+          if [ "$ACTUAL_SOURCE_SHA" != "$EXPECTED_SOURCE_SHA" ]; then
+            echo "::error::Bridge checked out unexpected Aegis source commit."
+            exit 1
+          fi
           echo "Gradle wrapper locations (maximum depth 3):"
           find private-source -maxdepth 3 -name gradlew -type f -print
 
