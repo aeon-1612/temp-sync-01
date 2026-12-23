@@ -249,3 +249,5 @@ jobs:
 # Build latest Sherpa atomic model download and one-shot fallback fixes.
 
 # Rebuild latest AGIS Sherpa fallback, fast local package routing, and signing newline fixes.
+
+# Rebuild Google SpeechRecognizer rollback with scoped STREAM_SYSTEM chime suppression.
