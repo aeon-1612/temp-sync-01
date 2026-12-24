@@ -305,3 +305,5 @@ jobs:
 # AGIS final ten-step verification: provider parsing, cold inventory, local routing, timer tests, Lite HUD, signing.
 
 # Trigger build for AiClient Kotlin compile fixes ce17d0a838c43c6c1da544e844019f9c9dfee857
+
+# Rebuild after sendGeneration return fix ce4a7a868fc021f4585090d5ec85c56ed91d96de
