@@ -299,3 +299,5 @@ jobs:
 # Final rebuild after removing every app-inventory step from named-chat command routing.
 
 # Verify final source after Kotlin interpolation and cold-start cache-order corrections.
+
+# Final validation for complete Hindi/English delay-only fragments and timer parser regression suite.
