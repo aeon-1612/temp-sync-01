@@ -317,3 +317,5 @@ jobs:
 # Build latest source after Action Lab trace, clipboard, chat-row and voice transcript fixes (557d292b4f3616221610da6c7978e904510630d6).
 
 # Rebuild after fixing AegisAccessibilityService first-chat verification Kotlin syntax (8963f9eb4c17e3beb9122eb7a06a356550d4a23e).
+
+# Rebuild after moving suspend first-chat click into a main-thread coroutine (7b7099cbbe475aec2959f9150b4cdeb148980ac7).
