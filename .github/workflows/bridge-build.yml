@@ -309,3 +309,4 @@ jobs:
 # Rebuild after sendGeneration return fix ce4a7a868fc021f4585090d5ec85c56ed91d96de
 
 # Rebuild latest feat/aegis-core-v2 universal offline automation engine and Action Lab.
+# Rebuild after fixing Android 10 Accessibility IME-enter compatibility in AegisAccessibilityService.
