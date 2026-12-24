@@ -281,3 +281,5 @@ jobs:
 # Rebuild after Devanagari imperative and direction-side normalization test corrections.
 
 # Build coroutine-based single-step routing, async app inventory, WhatsApp text staging and animated Home HUD.
+
+# Final build includes Dispatchers.IO inventory and cancellable WhatsApp chat composer flows.
