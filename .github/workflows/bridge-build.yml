@@ -291,3 +291,5 @@ jobs:
 # Rebuild after replacing the recursive HUD callback with an explicitly initialized Runnable object.
 
 # Rebuild latest source: UI routing, bounded IO inventory, delayed sequence enforcement, Gemini fallback, and stable TTS focus.
+
+# Rebuild after correcting local timer-fragment routing syntax; validate complete latest source head.
