@@ -297,3 +297,5 @@ jobs:
 # Rebuild final named-chat direct Accessibility routing and safety-guarded UI target clicks.
 
 # Final rebuild after removing every app-inventory step from named-chat command routing.
+
+# Verify final source after Kotlin interpolation and cold-start cache-order corrections.
