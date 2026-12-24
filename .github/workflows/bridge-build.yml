@@ -293,3 +293,5 @@ jobs:
 # Rebuild latest source: UI routing, bounded IO inventory, delayed sequence enforcement, Gemini fallback, and stable TTS focus.
 
 # Rebuild after correcting local timer-fragment routing syntax; validate complete latest source head.
+
+# Rebuild final named-chat direct Accessibility routing and safety-guarded UI target clicks.
