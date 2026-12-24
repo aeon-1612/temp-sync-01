@@ -283,3 +283,5 @@ jobs:
 # Build coroutine-based single-step routing, async app inventory, WhatsApp text staging and animated Home HUD.
 
 # Final build includes Dispatchers.IO inventory and cancellable WhatsApp chat composer flows.
+
+# Rebuild after fixing explicit Runnable type inference in the Home HUD animation callback.
