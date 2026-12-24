@@ -1,0 +1,1 @@
+Build AGIS from aeon-1612/Aegis-Assistant feat/aegis-core-v2 at current branch HEAD. Expected source HEAD: c1163a3a8ff5caa77394c8040530fc9ad0436c02
