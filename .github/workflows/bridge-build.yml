@@ -287,3 +287,5 @@ jobs:
 # Rebuild after fixing explicit Runnable type inference in the Home HUD animation callback.
 
 # Rebuild with deferred foreground verification and MIUI Open-app notification fallback.
+
+# Rebuild after replacing the recursive HUD callback with an explicitly initialized Runnable object.
