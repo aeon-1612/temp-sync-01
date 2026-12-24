@@ -285,3 +285,5 @@ jobs:
 # Final build includes Dispatchers.IO inventory and cancellable WhatsApp chat composer flows.
 
 # Rebuild after fixing explicit Runnable type inference in the Home HUD animation callback.
+
+# Rebuild with deferred foreground verification and MIUI Open-app notification fallback.
