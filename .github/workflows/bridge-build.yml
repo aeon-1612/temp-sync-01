@@ -327,3 +327,5 @@ jobs:
 # Rebuild after local intent normalization fixes.
 
 # Rebuild after screen-click precedence fix.
+
+# Rebuild against CommandRunner and typed-chat routing integration.
