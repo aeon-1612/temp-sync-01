@@ -331,3 +331,5 @@ jobs:
 # Rebuild against CommandRunner and typed-chat routing integration.
 
 # Rebuild after final CommandRunner service cleanup.
+
+# Build trigger: refresh private feat/aegis-core-v2 source
