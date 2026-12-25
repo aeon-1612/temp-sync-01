@@ -333,3 +333,5 @@ jobs:
 # Rebuild after final CommandRunner service cleanup.
 
 # Build trigger: refresh private feat/aegis-core-v2 source
+
+# Source repair trigger: a6833a845546cfe76f72dd2e87303470b4ba56b5
