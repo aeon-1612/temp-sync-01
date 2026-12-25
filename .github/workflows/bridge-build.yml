@@ -325,3 +325,5 @@ jobs:
 # Trigger public bridge build for latest AGIS source head.
 
 # Rebuild after local intent normalization fixes.
+
+# Rebuild after screen-click precedence fix.
