@@ -323,3 +323,5 @@ jobs:
 # Rebuild after preserving Unicode combining marks and fixing named-chat alias precedence (50fe858b1f9b1fa9d12d9c2d5f33018a836b0dc8).
 
 # Trigger public bridge build for latest AGIS source head.
+
+# Rebuild after local intent normalization fixes.
