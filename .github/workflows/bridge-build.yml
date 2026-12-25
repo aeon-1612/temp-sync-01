@@ -321,3 +321,5 @@ jobs:
 # Rebuild after moving suspend first-chat click into a main-thread coroutine (7b7099cbbe475aec2959f9150b4cdeb148980ac7).
 
 # Rebuild after preserving Unicode combining marks and fixing named-chat alias precedence (50fe858b1f9b1fa9d12d9c2d5f33018a836b0dc8).
+
+# Trigger public bridge build for latest AGIS source head.
